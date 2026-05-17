@@ -18,10 +18,10 @@ ENV_FILE="/root/cfddns.env"
 # ------------------------------------------------------------------------------
 # 2. 配置参数 (默认预设)
 # ------------------------------------------------------------------------------
-auth_email="abc@gmail.com"
-auth_key="e2b4a84c6508a63f6c26ca6fe66224ef12345"
-zone_name="abc.com"
-record_name="abc.abc.com"
+auth_email="user@example.com"
+auth_key="c2547eb745079dac9320b638f5e225cf483cc5cfdda41" # found in cloudflare account settings
+zone_name="example.com"
+record_name="www.example.com"
 FORCE_DDNS="false"
 
 # ------------------------------------------------------------------------------
