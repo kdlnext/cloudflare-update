@@ -18,10 +18,10 @@ ENV_FILE="/root/cfddns.env"
 # ------------------------------------------------------------------------------
 # 2. 配置参数 (默认预设)
 # ------------------------------------------------------------------------------
-auth_email="xyk92615@gmail.com"
-auth_key="e2b4a84c6508a63f6c26ca6fe66224ef29fca"
-zone_name="xyk.su"
-record_name="110.xyk.su"
+auth_email="abc@gmail.com"
+auth_key="e2b4a84c6508a63f6c26ca6fe66224ef12345"
+zone_name="abc.com"
+record_name="abc.abc.com"
 FORCE_DDNS="false"
 
 # ------------------------------------------------------------------------------
